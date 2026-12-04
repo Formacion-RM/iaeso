@@ -23,7 +23,7 @@ De aquí salen dos problemas que conviene distinguir:
 
 Las 4D son las cuatro competencias que necesitas para trabajar bien con IA. Son el hilo conductor del curso: cada semana nos centramos en una.
 
-![Las 4D de AI Fluency: Delegación, Descripción, Discernimiento y Diligencia](4d.png)
+![Las 4D de AI Fluency en orden: 1 Delegación, 2 Descripción, 3 Discernimiento y 4 Diligencia, cada una con su pregunta clave y un ejemplo, y el bucle entre Descripción y Discernimiento](img/4d.svg)
 
 | D | Pregunta clave | Semana |
 | --- | --- | --- |

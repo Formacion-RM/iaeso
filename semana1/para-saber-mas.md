@@ -4,11 +4,11 @@ Esto es una ampliación de los apuntes para quien quiera ir un poco más allá. 
 
 ## Tres formas de trabajar con IA
 
-| Forma | Qué significa | Ejemplo en clase |
-| --- | --- | --- |
-| Automatización | Le das a la IA una tarea cerrada y la hace | «Convierte estas 10 preguntas en un cuestionario tipo test» |
-| Aumento | Pensáis y creáis juntos, como en una conversación | «Hazme de abogado del diablo con esta propuesta de proyecto» |
-| Agencia | La IA trabaja con cierta autonomía, en varios pasos y con herramientas | «Busca recursos, ordénalos en una tabla y prepárame un borrador de presentación» |
+| Forma          | Qué significa                                                          | Ejemplo en clase                                                                 |
+| -------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Automatización | Le das a la IA una tarea cerrada y la hace                             | «Convierte estas 10 preguntas en un cuestionario tipo test»                      |
+| Aumento        | Pensáis y creáis juntos, como en una conversación                      | «Hazme de abogado del diablo con esta propuesta de proyecto»                     |
+| Agencia        | La IA trabaja con cierta autonomía, en varios pasos y con herramientas | «Busca recursos, ordénalos en una tabla y prepárame un borrador de presentación» |
 
 Cuanta más libertad le das a la IA, más tienes que vigilar lo que hace.
 
@@ -27,11 +27,11 @@ Un agente puede equivocarse varias veces seguidas sin que te des cuenta. Úsalo 
 
 Fíjate en que, en los tres casos, el problema no fue usar IA, sino no comprobar lo que dio.
 
-| Año | Caso | Qué pasó |
-| --- | --- | --- |
+| Año  | Caso                                                                                                                                                                | Qué pasó                                                                                                                                                            |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 2025 | [Informe de Deloitte para el Gobierno australiano](https://fortune.com/2025/10/07/deloitte-ai-australia-government-report-hallucinations-technology-290000-refund/) | Un informe que costó 440.000 dólares australianos citaba artículos que no existen y una frase inventada de un tribunal. Deloitte tuvo que devolver parte del dinero |
-| 2025 | [Lista de lecturas del Chicago Sun-Times](https://www.npr.org/2025/05/20/nx-s1-5405022/fake-summer-reading-list-ai) | Una lista de 15 libros para el verano, hecha con IA, recomendaba 10 libros que no existen, atribuidos a autores reales |
-| 2023 | [El abogado del caso Mata contra Avianca](https://www.cnbc.com/2023/05/30/chatgpt-cited-bogus-cases-for-a-new-york-federal-court-filing.html) | Presentó ante un juez casos judiciales que se había inventado ChatGPT. Solo lo comprobó preguntándole a la propia IA si eran reales. Le multaron con 5.000 dólares |
+| 2025 | [Lista de lecturas del Chicago Sun-Times](https://www.npr.org/2025/05/20/nx-s1-5405022/fake-summer-reading-list-ai)                                                 | Una lista de 15 libros para el verano, hecha con IA, recomendaba 10 libros que no existen, atribuidos a autores reales                                              |
+| 2023 | [El abogado del caso Mata contra Avianca](https://www.cnbc.com/2023/05/30/chatgpt-cited-bogus-cases-for-a-new-york-federal-court-filing.html)                       | Presentó ante un juez casos judiciales que se había inventado ChatGPT. Solo lo comprobó preguntándole a la propia IA si eran reales. Le multaron con 5.000 dólares  |
 
 **Idea para clase:** cualquiera de estos casos te sirve para abrir un debate con tu alumnado sobre por qué hay que comprobar lo que dice la IA.
 
@@ -50,12 +50,12 @@ No todo lo que hacemos con IA en educación es de alto riesgo: preparar una acti
 
 Los nombres y los menús cambian a menudo. Si no los encuentras, busca «memoria» en la ayuda de tu asistente.
 
-| Asistente | Dónde se revisa la memoria | Chat que no guarda nada |
-| --- | --- | --- |
-| Claude | Configuración → Capacidades → Memoria | Modo incógnito |
-| ChatGPT | Configuración → Personalización → Memoria | Chat temporal |
-| Gemini | Configuración → contexto personal o información guardada | Chat temporal |
-| Copilot | Configuración → Memoria o personalización | Depende de la versión y la cuenta |
+| Asistente | Dónde se revisa la memoria                               | Chat que no guarda nada           |
+| --------- | -------------------------------------------------------- | --------------------------------- |
+| Claude    | Configuración → Capacidades → Memoria                    | Modo incógnito                    |
+| ChatGPT   | Configuración → Personalización → Memoria                | Chat temporal                     |
+| Gemini    | Configuración → contexto personal o información guardada | Chat temporal                     |
+| Copilot   | Configuración → Memoria o personalización                | Depende de la versión y la cuenta |
 
 En Claude y ChatGPT, cada proyecto puede tener su propia memoria, separada de la del resto de tus conversaciones.
 

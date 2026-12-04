@@ -1,6 +1,6 @@
 # Semana 1 · Tareas · AI Fluency
 
-Las tareas obligatorias son las que tienes que entregar. Las opcionales son para quien quiera practicar un poco más y no hace falta entregarlas.
+Las tareas obligatorias son las que tienes que entregar. Las opcionales son para quien quiera practicar un poco más y no hace falta entregarlas. Las verás plegadas: pulsa sobre ellas para ver los pasos.
 
 ## Ruta de la semana
 
@@ -10,17 +10,17 @@ Ve siguiendo los pasos en orden. Las tareas opcionales están justo al lado del 
 | --- | --- | --- |
 | 1 | T1.1 · Pizarra 4D inicial | Obligatoria |
 | 2 | Apuntes 1 · Qué es un modelo de lenguaje | Lectura |
-|  | O1 · Comprueba las fuentes | Opcional |
-|  | O2 · Alucinación visual | Opcional |
+| | O1 · Comprueba las fuentes | Opcional |
+| | O2 · Alucinación visual | Opcional |
 | 3 | Apuntes 2 y 3 · Las 4D y Delegación | Lectura |
-|  | O3 · Mi semáforo | Opcional |
+| | O3 · Mi semáforo | Opcional |
 | 4 | Apuntes 4 y 5 · Contexto, fuentes, memoria y precauciones | Lectura |
 | 5 | Vídeo 1 · Preséntate una vez y deja de repetirte | Vídeo |
 | 6 | T1.2 · Crea tu proyecto «IA para docentes» | Obligatoria |
 | 7 | Vídeo 2 · Pídele que te pregunte antes de responder | Vídeo |
 | 8 | T1.3 · Dentro y fuera del proyecto | Obligatoria |
-|  | O4 · ¿Qué recuerda? | Opcional |
-|  | O5 · Otro asistente | Opcional |
+| | O4 · ¿Qué recuerda? | Opcional |
+| | O5 · Otro asistente | Opcional |
 | 9 | Entrega, Ficha 4D y foro | Obligatoria |
 | 10 | Para saber más | Opcional |
 
@@ -36,7 +36,7 @@ Hazla **antes** de leer los apuntes. En la pizarra colaborativa de Aules, contes
 No hay respuestas buenas ni malas. En la semana 5 volverás a contestarlas y verás cuánto has cambiado.
 
 <details>
-<summary>➕ O1 · Comprueba las fuentes (opcional)</summary>
+<summary>➕ O1 · Comprueba las fuentes (opcional): ¿dicen los enlaces lo que dice la IA?</summary>
 
 Hazla después de leer el apartado 1 de los apuntes.
 
@@ -47,14 +47,14 @@ Hazla después de leer el apartado 1 de los apuntes.
 </details>
 
 <details>
-<summary>➕ O2 · Alucinación visual (opcional)</summary>
+<summary>➕ O2 · Alucinación visual (opcional): busca los errores de un mapa hecho con IA</summary>
 
 Pide a tu asistente esta imagen: *«Un mapa de la Comunitat Valenciana con sus comarcas y sus nombres rotulados»*. Busca los fallos: nombres inventados, comarcas fuera de sitio o faltas de ortografía.
 
 </details>
 
 <details>
-<summary>➕ O3 · Mi semáforo (opcional)</summary>
+<summary>➕ O3 · Mi semáforo (opcional): clasifica diez tareas de tu semana</summary>
 
 Hazla después de leer el apartado 3 de los apuntes. Escribe diez tareas reales de tu semana como docente y clasifícalas en verde, ámbar o rojo, con una línea que explique por qué. Si te apetece, compártelo en el foro.
 
@@ -67,16 +67,16 @@ Hazla después de leer los apuntes y ver el vídeo 1.
 1. **Entra con tu cuenta personal** en el asistente que elijas. Si ya tienes cuenta, úsala; si no, créate una. No uses tu contraseña de la Conselleria.
 2. **Crea un proyecto** llamado **IA para docentes**, o lo que se le parezca en tu asistente:
 
-| Asistente | Cómo se llama | Dónde se crea |
-| --- | --- | --- |
-| Claude (claude.ai) | Proyecto | Barra lateral → Proyectos → Crear proyecto |
-| ChatGPT (chatgpt.com) | Proyecto | Barra lateral → Proyectos → Nuevo proyecto |
-| Gemini (gemini.google.com) | Gem | Gems → Nuevo Gem |
-| Le Chat de Mistral (chat.mistral.ai) | Proyecto | Barra lateral → Proyectos → + |
-| Perplexity (perplexity.ai) | Espacio | Barra lateral → Espacios → Crear espacio |
-| Copilot | Notebook | Copilot → Notebooks → Nuevo notebook |
+    | Asistente | Cómo se llama | Dónde se crea |
+    | --- | --- | --- |
+    | Claude (claude.ai) | Proyecto | Barra lateral → Proyectos → Crear proyecto |
+    | ChatGPT (chatgpt.com) | Proyecto | Barra lateral → Proyectos → Nuevo proyecto |
+    | Gemini (gemini.google.com) | Gem | Gems → Nuevo Gem |
+    | Le Chat de Mistral (chat.mistral.ai) | Proyecto | Barra lateral → Proyectos → + |
+    | Perplexity (perplexity.ai) | Espacio | Barra lateral → Espacios → Crear espacio |
+    | Copilot | Notebook | Copilot → Notebooks → Nuevo notebook |
 
-Te recomendamos **Claude o ChatGPT**, porque son los que usamos en los ejemplos del curso, pero cualquiera de la lista te vale. Copilot Notebooks solo funciona con licencia de Microsoft 365 (o con la cuenta GVA, si la Conselleria lo tiene activado). Los menús cambian a menudo: si no encuentras algo, busca «proyecto» o «instrucciones» en la ayuda de tu asistente.
+    Te recomendamos **Claude o ChatGPT**, porque son los que usamos en los ejemplos del curso, pero cualquiera de la lista te vale. Copilot Notebooks solo funciona con licencia de Microsoft 365 (o con la cuenta GVA, si la Conselleria lo tiene activado). Los menús cambian a menudo: si no encuentras algo, busca «proyecto» o «instrucciones» en la ayuda de tu asistente.
 
 3. **Abre las instrucciones del proyecto** (en un Gem es el campo «Instrucciones»; en Copilot, «Instrucciones de Copilot») y escribe tu perfil a partir de esta plantilla. Cambia lo que está entre corchetes.
 4. **Guarda** y haz una **captura** de las instrucciones: la necesitarás para la entrega.
@@ -109,13 +109,13 @@ Hazla después de ver el vídeo 2. Vas a ver con tus propios ojos que el context
 1. **Fuera del proyecto**, en un chat normal, escribe: *«Propón una actividad de 15 minutos para empezar mi próxima clase»*.
 2. **Dentro del proyecto «IA para docentes»**, escribe exactamente lo mismo.
 3. Compara las dos respuestas y escribe cuatro o cinco líneas:
-   - ¿Qué se tuvo que **inventar** la IA fuera del proyecto (materia, curso, nivel…)?
-   - ¿Qué **cambió** dentro del proyecto gracias a tus instrucciones?
-   - ¿Cuál usarías en clase? ¿Qué le cambiarías?
+    - ¿Qué se tuvo que **inventar** la IA fuera del proyecto (materia, curso, nivel…)?
+    - ¿Qué **cambió** dentro del proyecto gracias a tus instrucciones?
+    - ¿Cuál usarías en clase? ¿Qué le cambiarías?
 4. Haz una **captura** de las dos respuestas.
 
 <details>
-<summary>➕ O4 · ¿Qué recuerda? (opcional)</summary>
+<summary>➕ O4 · ¿Qué recuerda? (opcional): la memoria dentro, fuera y en incógnito</summary>
 
 1. Pregunta *«¿Qué sabes de mí y de mi alumnado?»* en tres sitios: dentro del proyecto, en un chat normal y en un chat temporal o incógnito.
 2. Compara las tres respuestas.
@@ -124,7 +124,7 @@ Hazla después de ver el vídeo 2. Vas a ver con tus propios ojos que el context
 </details>
 
 <details>
-<summary>➕ O5 · Otro asistente (opcional)</summary>
+<summary>➕ O5 · Otro asistente (opcional): repite T1.3 con otro asistente</summary>
 
 Crea el mismo proyecto en otro asistente de la tabla de T1.2 y repite T1.3. ¿Se nota la misma diferencia entre dentro y fuera? ¿Cuál te ha respondido mejor?
 
