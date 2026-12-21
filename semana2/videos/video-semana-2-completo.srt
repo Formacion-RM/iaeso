@@ -1,0 +1,297 @@
+1
+00:00:10,700 --> 00:00:16,723
+Hola. Si alguna vez has pedido una actividad y
+te han devuelto algo que no encaja con tu clase,
+
+2
+00:00:16,773 --> 00:00:20,623
+el problema casi nunca es la
+IA: es lo que no le has contado.
+
+3
+00:00:23,773 --> 00:00:26,868
+Cuando pides una actividad
+en una sola línea,
+
+4
+00:00:26,918 --> 00:00:31,132
+la IA tiene que decidir por ti
+el curso, el nivel, el tiempo,
+
+5
+00:00:31,182 --> 00:00:33,858
+los agrupamientos y hasta la evidencia.
+
+6
+00:00:34,458 --> 00:00:36,939
+Y lo decide sin conocer a tu grupo.
+
+7
+00:00:40,089 --> 00:00:43,023
+La solución es escribir
+un brief antes de pedir.
+
+8
+00:00:43,623 --> 00:00:44,890
+No es un formulario:
+
+9
+00:00:44,940 --> 00:00:50,353
+son seis datos que tú ya tienes en la cabeza
+y que la IA necesita para no inventar.
+
+10
+00:00:53,503 --> 00:00:55,009
+Materia y curso.
+
+11
+00:00:55,609 --> 00:00:57,266
+Objetivo de aprendizaje.
+
+12
+00:00:57,866 --> 00:01:00,881
+Qué saben ya y qué errores son habituales.
+
+13
+00:01:01,481 --> 00:01:04,310
+Cómo es el grupo, sin datos personales.
+
+14
+00:01:04,910 --> 00:01:06,799
+Tiempo y recursos reales.
+
+15
+00:01:07,399 --> 00:01:09,346
+Y qué formato quieres recibir.
+
+16
+00:01:12,496 --> 00:01:13,851
+Mira la diferencia.
+
+17
+00:01:14,451 --> 00:01:18,302
+A la izquierda, una petición
+que deja todo abierto.
+
+18
+00:01:18,902 --> 00:01:24,955
+A la derecha, el mismo tema con curso,
+objetivo, errores frecuentes, grupo, tiempo,
+
+19
+00:01:25,005 --> 00:01:26,793
+recursos y una evidencia.
+
+20
+00:01:29,943 --> 00:01:33,527
+Con el brief, la respuesta
+ya no es una idea suelta.
+
+21
+00:01:34,127 --> 00:01:38,326
+Es una secuencia que cabe en una
+sesión y que puedes llevar al aula.
+
+22
+00:01:41,476 --> 00:01:44,851
+El brief se guarda en tu
+proyecto «IA para docentes».
+
+23
+00:01:45,451 --> 00:01:51,009
+Lo escribes una vez y solo cambias lo que
+cambia: el tema, el grupo o el objetivo.
+
+24
+00:01:54,159 --> 00:01:56,651
+No pongas datos reales de tu alumnado.
+
+25
+00:01:57,251 --> 00:02:01,520
+No dejes el objetivo en «repasar el
+tema»: di qué tienen que saber hacer.
+
+26
+00:02:02,120 --> 00:02:08,014
+Y revisa el tiempo: la IA suele proponer
+más de lo que cabe en 55 minutos.
+
+27
+00:02:11,164 --> 00:02:14,017
+Antes de usarla, comprueba seis cosas:
+
+28
+00:02:14,617 --> 00:02:16,367
+que encaja en tu currículo,
+
+29
+00:02:16,717 --> 00:02:18,245
+que cabe en el tiempo,
+
+30
+00:02:18,595 --> 00:02:20,206
+que tienes los recursos,
+
+31
+00:02:20,556 --> 00:02:22,363
+que contempla la diversidad,
+
+32
+00:02:22,713 --> 00:02:24,858
+que puedes recoger una evidencia
+
+33
+00:02:25,208 --> 00:02:27,642
+y que no has pegado datos personales.
+
+34
+00:02:30,792 --> 00:02:32,077
+Ahora te toca a ti.
+
+35
+00:02:32,677 --> 00:02:36,969
+Escribe tu brief, pide la actividad
+y guarda la que te quedes.
+
+36
+00:02:37,569 --> 00:02:40,039
+La usarás en las próximas semanas.
+
+37
+00:02:43,115 --> 00:02:43,448
+Hola.
+
+38
+00:02:44,048 --> 00:02:49,195
+Hoy vas a convertir tu actividad en una
+aplicación que el alumnado puede usar,
+
+39
+00:02:49,245 --> 00:02:51,394
+sin escribir una línea de código.
+
+40
+00:02:54,544 --> 00:02:58,787
+Se llama vibecoding: tú describes
+lo que quieres con tus palabras,
+
+41
+00:02:58,837 --> 00:03:01,715
+la IA programa la
+aplicación y tú la pruebas.
+
+42
+00:03:02,315 --> 00:03:04,959
+En Canva IA está en el botón Programar.
+
+43
+00:03:08,109 --> 00:03:12,575
+Entras en Canva, abres la pestaña
+Canva IA y pulsas Programar.
+
+44
+00:03:13,175 --> 00:03:18,152
+A la izquierda tendrás el chat y a la
+derecha, la vista previa de lo que genera.
+
+45
+00:03:21,302 --> 00:03:24,282
+Empezamos con un prompt corto, como este.
+
+46
+00:03:24,882 --> 00:03:29,906
+La aplicación funciona, pero pide el email
+y un tema de interés que nadie ha pedido.
+
+47
+00:03:30,506 --> 00:03:33,753
+Como no le has dicho nada,
+la IA lo decide por ti.
+
+48
+00:03:36,903 --> 00:03:39,895
+Después, vas pidiendo
+cambios de uno en uno.
+
+49
+00:03:40,495 --> 00:03:42,976
+Así sabes qué ha provocado cada uno.
+
+50
+00:03:43,576 --> 00:03:48,332
+Cada petición genera una versión
+nueva, y siempre puedes volver atrás.
+
+51
+00:03:51,482 --> 00:03:54,312
+Cuando algo no funciona, díselo tal cual.
+
+52
+00:03:54,912 --> 00:03:58,136
+En el ejemplo, el vídeo
+incrustado no se veía.
+
+53
+00:03:58,736 --> 00:04:03,481
+Bastó con decir que no funcionaba y
+pedir un botón que lo abriera en YouTube.
+
+54
+00:04:06,631 --> 00:04:10,238
+Pruébala como si fueras
+alumno, con datos inventados.
+
+55
+00:04:10,838 --> 00:04:12,684
+Responde bien, responde mal,
+
+56
+00:04:12,734 --> 00:04:17,696
+y mira en la pestaña Datos que las
+respuestas llegan a la hoja de cálculo.
+
+57
+00:04:20,846 --> 00:04:22,444
+Cuidado con los datos.
+
+58
+00:04:23,044 --> 00:04:26,593
+Una aplicación publicada
+es una página web pública.
+
+59
+00:04:27,193 --> 00:04:28,612
+No uses nombres reales,
+
+60
+00:04:28,662 --> 00:04:33,657
+pide solo lo imprescindible y mira qué
+ve cualquier persona que abra el enlace.
+
+61
+00:04:36,807 --> 00:04:40,460
+Cuando la hayas revisado, pulsa
+Publicar y elige un nombre.
+
+62
+00:04:41,060 --> 00:04:46,072
+Tendrás una dirección propia que puedes
+compartir con tus compañeros en el foro.
+
+63
+00:04:49,222 --> 00:04:50,217
+Ahora te toca.
+
+64
+00:04:50,817 --> 00:04:55,383
+Prueba un prompt corto, luego uno
+con tu brief, pide dos cambios,
+
+65
+00:04:55,433 --> 00:04:56,874
+pruébala y publícala.
+
+66
+00:04:57,474 --> 00:04:59,665
+Guarda los prompts de cada versión.
+
