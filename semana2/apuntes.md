@@ -1,8 +1,8 @@
 # Semana 2 · Apuntes · Actividades
 
-> **Borrador de trabajo.** Esqueleto pendiente de revisión con Manoli. Los ejemplos y las imágenes se cerrarán al preparar las presentaciones.
+> **Borrador de trabajo.** Esqueleto pendiente de revisión con Manoli.
 
-Esta semana diseñas **una situación de aprendizaje** de ESO o Bachillerato con ayuda de la IA y la conviertes en **una aplicación web que el alumnado puede usar**, hecha con *vibecoding* en Canva IA: describes lo que quieres y la IA programa. Es la semana de la **Descripción**: cuanto mejor expliques el contexto, menos tendrá que inventar la IA. Son unos 35 minutos de lectura.
+Esta semana diseñas **una situación de aprendizaje** de ESO o Bachillerato con ayuda de la IA y la conviertes en **una aplicación web que el alumnado puede usar**, hecha con *vibecoding* en Canva IA: describes lo que quieres y la IA programa. Es la semana de la **Descripción**: cuanto mejor expliques el contexto, menos tendrá que inventar la IA. Son unos 40 minutos de lectura.
 
 ## 1. Qué es diseñar una actividad con IA
 
@@ -83,38 +83,117 @@ Descripción y Discernimiento forman el **bucle**: describes, revisas lo que te 
 
 ## 5. De la actividad a una aplicación: vibecoding con Canva IA
 
-*Vibecoding* es crear una aplicación **describiéndola en lenguaje natural**: tú escribes qué quieres y la IA genera el código. No hace falta saber programar. Canva IA lo ofrece con el botón **«</> Programar»** (en Canva, pestaña **Canva IA**).
+*Vibecoding* es crear una aplicación **describiéndola en lenguaje natural**: tú escribes qué quieres y la IA genera el código. No hace falta saber programar. En [Canva](https://www.canva.com) lo ofrece **Canva IA** con el botón **«</> Programar»**.
 
-Lo que te da Canva IA al programar:
+**Canva** es una herramienta de diseño pensada para quien no es diseñador. **Canva IA** son las funciones de IA dentro de Canva (diseño, imágenes, documentos, vídeo y código). Es útil para carteles, fichas, presentaciones y materiales visuales de aula. Y avisa en pantalla de que **puede cometer errores**: lo que genera se revisa siempre.
+
+Al programar, Canva IA te da:
 
 - **Vista previa** inmediata de lo que genera, para probarlo como si fueras alumno.
 - **Historial de versiones:** cada petición genera una versión nueva y puedes volver atrás.
-- **Datos:** las respuestas del alumnado se guardan en una **hoja de cálculo de Canva**.
+- **Datos:** las respuestas se guardan en una **hoja de cálculo de Canva**, como en un formulario de Office 365 o de Google.
 - **Publicación** en una dirección propia del tipo `nombre.my.canva.site`.
 
-Sirve para fichas interactivas, formularios, juegos de arrastrar y soltar, líneas del tiempo, cuestionarios o actividades de clasificación. Canva IA avisa de que **puede cometer errores**: lo que genera se revisa siempre.
+![Chat de Canva Programación con el historial de versiones, el cuadro de petición («prompt») y la vista previa de un juego de arrastrar y soltar](img/versiones-chat.png)
 
-### Un ejemplo: «Le damos la vuelta a la clase»
+*Un ejemplo de Canva Programación: a la izquierda, el chat con las versiones y el cuadro donde escribes el «prompt»; a la derecha, la vista previa del juego.*
 
-Un docente quiere un formulario para su clase *flipped classroom*: el alumnado ve un vídeo en casa y responde unas preguntas. Se construye en **cuatro versiones**, una petición cada vez:
+### Mini-práctica: «Le damos la vuelta a la clase»
 
-| Versión | Qué pide el docente | Qué ocurre |
-| --- | --- | --- |
-| 1 | «Generar un formulario para mi clase flipped classroom. Título "LE DAMOS LA VUELTA A LA CLASE"» | Funciona, pero pide email y tema de interés: la IA **rellena los huecos** (el prompt era pobre). |
-| 2 | «Solo necesito el nombre del estudiante y el título del vídeo. Añade un bloque para insertar un vídeo de YouTube» | Se simplifica, pero el vídeo incrustado **no se ve**. |
-| 3 | Añade la URL del vídeo, un icono para alumnado con dislexia y dos campos: «¿Tienes dudas?» (con instrucciones) y «¿Qué has aprendido?» | Aparecen los campos, pero el vídeo sigue sin funcionar. |
-| 4 | Un banner «Último día: viernes 5», **sustituir el vídeo por un botón rojo «Ver vídeo en YouTube»** con su enlace, texto de ayuda y títulos en negrita con dos puntos | Versión final: la usa el alumnado y las respuestas llegan a la hoja de cálculo. |
+**Objetivo:** generar una página web para trabajar con *flipped classroom* (ver un vídeo en casa y contestar unas preguntas) y publicarla en el dominio de Canva. Se construye en **cuatro versiones**, una petición cada vez. Puedes ver el [resultado ya publicado](https://damos-la-vuelta-a-la-clase.my.canva.site/) y consultar la [presentación de la mini-práctica](actividad/actividad_vibecoding_con_canva-ia.pdf) y los [cuatro prompts en un solo documento](actividad/Ejemplo%20aplicación%20CanvaIA.pdf).
 
-Fíjate en cuatro cosas:
+> **Antes de empezar.** Entra en Canva con tu **cuenta personal** (no la de la Conselleria). Esta aplicación recoge el **nombre del estudiante**: en el curso **no uses nombres reales**; pon un alias o un número de lista, o no recojas ningún dato. Lo que publicas en `my.canva.site` es una página web pública.
+
+#### Paso 1 · Abrir «Programar»
+
+1. En la página de inicio de Canva, abre la pestaña **Canva IA** (1) y pulsa el botón de herramientas (2).
+2. Se muestran las opciones: **Diseñar, Imagen, Doc, Programar y Vídeo**. Algunas son de pago (marcadas con una corona).
+3. Pulsa **«</> Programar»**.
+
+![Inicio de Canva IA: pestaña Canva IA (1) y botón de herramientas (2); opciones Diseñar, Imagen, Doc, Programar y Vídeo](img/canva-programar.png)
+
+Al elegir Programar, Canva te propone ideas para empezar: una línea del tiempo interactiva, un juego de tarjetas de aprendizaje, una actividad de clasificación para tu clase, un juego de vocabulario, de memoria…
+
+![Pantalla de Canva IA con «Programar» activo, chats recientes e ideas de aplicaciones](img/canva-ideas.png)
+
+#### Paso 2 · Versión 1: un prompt pobre a propósito
+
+Escribe dentro del chat:
+
+```text
+Generar un formulario para mi clase flipped classroom. Título "LE DAMOS LA VUELTA A LA CLASE".
+```
+
+Canva genera la **versión 1**. Funciona, pero **la IA ha rellenado los huecos**: pide email y tema de interés que nadie le ha pedido. El prompt era muy pobre.
+
+![Prompt de la versión 1 y formulario generado con nombre, email, tema de interés y comentarios](img/v1-prompt-resultado.png)
+
+Desde la primera versión ya puedes ver las respuestas: pulsa **«Datos»** en la barra superior y se abre la **hoja de cálculo de Canva** conectada a tu aplicación, con una columna por cada campo del formulario.
+
+![Botón Datos de la barra superior, hoja de cálculo conectada y columnas de la hoja](img/v1-datos-hoja.png)
+
+#### Paso 3 · Versión 2: solo lo que necesitas
+
+```text
+Solo necesito el nombre del estudiante y el título del vídeo. Añade un bloque para insertar un vídeo de youtube.
+```
+
+Se genera la **versión 2** (y una hoja de cálculo nueva). El formulario se simplifica a dos campos, pero **el vídeo no se ve**: aparece un recuadro gris.
+
+![Versión 2: la IA simplifica el formulario, pero el vídeo incrustado no se muestra](img/v2-video-no-se-ve.png)
+
+#### Paso 4 · Versión 3: más campos y la dirección del vídeo
+
+```text
+Modifica el apartado del vídeo añadiendo su url: https://www.youtube.com/watch?v=zeYS3xsyRGI
+Añade un icono visual para alumnado con dislexia.
+Añade además los siguientes campos de texto
+1. ¿Tienes dudas?
+Si es que sí, vuelve a ver el vídeo parándolo y rebobinando donde tengas dudas. Si después de verlo dos veces sigues teniendo dudas, escríbelas en este campo para resolverlas en clase. Si es que no solo escribe "No".
+2. ¿Qué has aprendido?
+```
+
+Aparecen los dos campos nuevos y un icono de libro, pero **el vídeo sigue sin verse**.
+
+![Versión 3: prompt, cambios realizados por la IA y formulario con los campos «¿Tienes dudas?» y «¿Qué has aprendido?»](img/v3-campos.png)
+
+> El enlace del ejemplo es [un vídeo de YouTube sobre los determinantes](https://www.youtube.com/watch?v=zeYS3xsyRGI) para primaria. **Sustitúyelo por uno adecuado a tu curso**, o por un recurso tuyo.
+
+#### Paso 5 · Versión 4: cuando algo falla, díselo tal cual
+
+```text
+- Añade un apartado con un icono de un calendario con el texto: "Último día: viernes 5".
+- El enlace incrustado del vídeo no funciona. Cambia el campo del vídeo por un botón grande en rojo con el icono de youtube con el texto "Ver vídeo en YouTube" que acceda a la siguiente url https://www.youtube.com/watch?v=zeYS3xsyRGI Añade el texto de ayuda "Haz clic para ver el vídeo antes de responder las preguntas".
+- Pon todos los títulos de los campos en negrita y dos puntos al final.
+```
+
+Esta es la **versión final**: banner con la fecha límite, botón rojo que abre el vídeo en YouTube, texto de ayuda y títulos en negrita con dos puntos. No hizo falta saber por qué fallaba el vídeo incrustado: bastó con decirlo y pedir otra solución.
+
+![Versión 4: prompt, cambios completados y formulario final con el botón rojo «Ver vídeo en YouTube»](img/v4-cambios.png)
+
+Compara la primera y la última versión: el mismo formulario, pero la segunda pide solo lo que te interesa.
+
+![Versión 1 junto a la versión 4 del formulario](img/v1-frente-v4.png)
+
+#### Paso 6 · Pruébala como alumno
+
+Rellena el formulario con **datos ficticios**, pulsa **«Enviar»** y comprueba que aparece el mensaje de agradecimiento y que **la respuesta llega a la hoja de «Datos»**, con una fila nueva. Responde bien, responde mal y revisa lo que se guarda: el comportamiento es el mismo que el de un formulario de Office 365 o de Google.
+
+#### Paso 7 · Publicar
+
+Pulsa **«Publicar»** (arriba a la derecha), elige o edita la dirección `<nombre>.my.canva.site`, y vuelve a pulsar **«Publicar»**. La dirección aparece marcada como **Pública**: cualquiera con el enlace puede abrirla. Ejemplo: <https://damos-la-vuelta-a-la-clase.my.canva.site/>.
+
+![Menú Publicar con la dirección de la web marcada como pública y la aplicación abierta en el navegador](img/publicar.png)
+
+### Lo que hay que aprender del ejemplo
 
 1. **El primer prompt era pobre a propósito.** Es la «petición corta» de la tarea 1: la IA decide por ti.
 2. **Cada petición cambia una cosa o un pequeño grupo de cosas.** Así sabes qué ha provocado cada cambio.
 3. **Cuando algo falla, se lo dices tal cual:** «el enlace incrustado del vídeo no funciona. Cambia el campo por un botón…». No hace falta saber por qué falla.
 4. **Se prueba como alumno** y se comprueba que los datos llegan a la hoja.
+5. **Un icono no es accesibilidad.** El ejemplo pide «un icono visual para alumnado con dislexia» y la IA añade un libro. Eso no hace accesible la página: revisa contraste, tamaño de letra y uso con teclado.
 
-> Esta aplicación recoge el **nombre del estudiante**. En el curso **no uses nombres reales**: pide un alias o un número de lista, o no recojas ningún dato. Lo publicado en `my.canva.site` es una página web pública.
-
-### Del brief a la aplicación
+### Del brief a tu aplicación
 
 Tu brief de seis datos sirve también para programar. Añade solo tres cosas:
 
