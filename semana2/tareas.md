@@ -2,7 +2,7 @@
 
 > **Borrador de trabajo.** Esqueleto pendiente de revisión con Manoli.
 
-Las tareas obligatorias son las que tienes que entregar: con la lectura y los vídeos, son unas **2 horas y 30 minutos**. Las opcionales son para quien quiera practicar más: elige las que te interesen, no hace falta hacerlas todas ni entregarlas.
+Las tareas obligatorias son las que tienes que entregar: con la lectura y los vídeos, son unas **2 horas y 30 minutos**. Las opcionales son para quien quiera practicar más: elige las que te interesen, no hace falta hacerlas todas ni entregarlas. Las verás plegadas: pulsa sobre ellas para ver los pasos.
 
 ## Ruta de la semana
 
@@ -14,16 +14,16 @@ Ve siguiendo los pasos en orden. Las tareas opcionales están justo al lado del 
 | 2 | T2.1 · Radiografía de una petición | Obligatoria | 20 min |
 | | O1 · Tu brief maestro | Opcional | 15 min |
 | 3 | Vídeo 1 · Seis datos que cambian la actividad | Vídeo | 3 min |
-| 4 | T2.2 · Tu brief y tu actividad | Obligatoria | 40 min |
-| 5 | Apuntes 3 y 4 · De la petición a la iteración | Lectura | 12 min |
-| 6 | Vídeo 2 · Tres versiones y una decisión | Vídeo | 3 min |
-| 7 | T2.3 · Tres versiones y una decisión | Obligatoria | 30 min |
-| | O2 · Una actividad sin pantallas | Opcional | 20 min |
-| | O3 · Adapta para tres perfiles | Opcional | 30 min |
-| | O4 · Un revisor que no te dé la razón | Opcional | 25 min |
-| 8 | Apuntes 5 y 6 · Revisar y hacer crecer el proyecto | Lectura | 8 min |
-| | O5 · De actividad a situación de aprendizaje | Opcional | 30 min |
-| 9 | Entrega, Ficha 4D y foro | Obligatoria | 20 min |
+| 4 | T2.2 · Tu brief y tu actividad | Obligatoria | 30 min |
+| 5 | Apuntes 3, 4 y 5 · Petición, iteración y vibecoding | Lectura | 15 min |
+| 6 | Vídeo 2 · De la actividad a una aplicación con Canva IA | Vídeo | 3 min |
+| 7 | T2.3 · Vibecoding con Canva IA | Obligatoria | 50 min |
+| | O2 · Tres enfoques antes de generar | Opcional | 20 min |
+| | O3 · Revisa la privacidad de tu aplicación | Opcional | 20 min |
+| | O4 · Accesibilidad y apoyos | Opcional | 30 min |
+| | O5 · Otro tipo de aplicación | Opcional | 30 min |
+| 8 | Apuntes 6 y 7 · Revisar y hacer crecer el proyecto | Lectura | 8 min |
+| 9 | Entrega, Ficha 4D y foro | Obligatoria | 15 min |
 | 10 | Para saber más | Opcional | 1 h |
 
 **Total obligatorio:** unas 2 h 30 min. **Con todas las opcionales:** unas 5 h 30 min.
@@ -31,11 +31,13 @@ Ve siguiendo los pasos en orden. Las tareas opcionales están justo al lado del 
 **Los vídeos de esta semana:**
 
 - **Vídeo 1 · Seis datos que cambian la actividad.** El brief que convierte «hazme una actividad» en una propuesta que encaja con tu curso, tu grupo y tu tiempo.
-- **Vídeo 2 · Tres versiones y una decisión.** Cómo pedir enfoques distintos, elegir con criterios y adaptar la actividad sin empezar de cero.
+- **Vídeo 2 · De la actividad a una aplicación con Canva IA.** Cómo describir una aplicación, probarla, pedir un cambio cada vez y publicarla.
+
+**Material de apoyo:** [presentación de la mini-práctica con Canva IA](actividad/actividad_vibecoding_con_canva-ia.pdf) y [ejemplo de los cuatro prompts](actividad/Ejemplo%20aplicación%20CanvaIA.pdf).
 
 ## T2.1 · Radiografía de una petición (obligatoria)
 
-Hazla después de leer los apartados 1 y 2 de los apuntes. Vas a ver con tus propios ojos qué decide la IA cuando no le explicas el contexto. Elige un tema real de tu programación.
+Hazla después de leer los apartados 1 y 2 de los apuntes. Vas a ver con tus propios ojos qué decide la IA cuando no le explicas el contexto. Elige un tema real de tu programación de ESO o Bachillerato.
 
 1. **Dentro de tu proyecto «IA para docentes»**, escribe una petición corta: *«Propón una actividad sobre [tu tema]»*.
 2. **Guarda la respuesta** y anota qué ha tenido que decidir la IA por ti: curso, nivel, tiempo, agrupamiento, recursos, evidencia.
@@ -68,13 +70,14 @@ Añádelo a las instrucciones del proyecto, debajo de tu perfil. Compruébalo pi
 
 ## T2.2 · Tu brief y tu actividad (obligatoria)
 
-Hazla después de leer los apuntes y ver el vídeo 1. Vas a diseñar la actividad que usarás en las semanas 3 y 4.
+Hazla después de leer los apuntes y ver el vídeo 1. Vas a diseñar la situación de aprendizaje que convertirás en aplicación en T2.3 y que usarás en las semanas 3 y 4.
 
-1. **Elige un tema** de tu programación que vayas a trabajar de verdad.
+1. **Elige un tema** de tu programación de ESO o Bachillerato que vayas a trabajar de verdad.
 2. **Rellena el brief** de los seis datos. Si te falta alguno, invéntalo de forma plausible: nunca uses datos personales reales.
 3. **Pide la actividad dentro del proyecto** con la plantilla del apartado 3 de los apuntes.
 4. **Lee la propuesta** y quédate con lo que te sirva. Puedes mezclar partes de varias respuestas, pero la decisión es tuya.
-5. **Escribe tu ficha de actividad** con estos campos:
+5. **Elige qué parte será la aplicación:** una ficha interactiva, un formulario, un juego, una actividad de clasificar o ordenar… Una sola, sencilla y que quepa en 10-15 minutos de clase.
+6. **Escribe tu ficha de actividad** con estos campos:
 
     ```text
     ACTIVIDAD · [título]
@@ -89,69 +92,86 @@ Hazla después de leer los apuntes y ver el vídeo 1. Vas a diseñar la activida
       3. Cierre (min):
     Evidencia de aprendizaje:
     Adaptación para diversidad:
+    Aplicación: qué hace el alumnado y qué datos recoge (solo alias o ninguno):
     ```
 
-6. **Guárdala** como «Actividad S2». La necesitarás en la Semana 3 para crear la rúbrica y en la Semana 4 para corregir y mejorar.
+7. **Guárdala** como «Actividad S2». La necesitarás en la Semana 3 para crear la rúbrica y en la Semana 4 para corregir y mejorar.
 
-## T2.3 · Tres versiones y una decisión (obligatoria)
+## T2.3 · Vibecoding con Canva IA (obligatoria)
 
-Hazla después de ver el vídeo 2. No se trata de quedarte con la primera respuesta, sino de elegir y adaptar.
+Hazla después de ver el vídeo 2. Vas a convertir la parte de tu actividad que elegiste en T2.2 en **una aplicación web que funciona**. Sigue el mismo recorrido que la mini-práctica de «Le damos la vuelta a la clase»: de una primera versión pobre a una versión final, cambiando una cosa cada vez.
 
-1. **Pide tres enfoques** antes de desarrollar ninguno:
+**Antes de empezar:** entra en [Canva](https://www.canva.com) con tu **cuenta personal** (no la de la Conselleria) y comprueba que en la pestaña **Canva IA** aparece el botón **«</> Programar»**. Si tu cuenta no lo tiene, usa la alternativa del final de la tarea. **No pegues datos personales reales.**
 
-    ```text
-    Dame tres enfoques distintos para esta actividad, en una línea cada uno.
-    No desarrolles ninguno todavía. Para cada uno, dime qué gana y qué pierde
-    con mi grupo y mis recursos.
-    ```
+1. **Abre Canva IA → «</> Programar».** Verás un chat y, al lado, la vista previa.
+2. **Versión 1 · prompt corto.** Escribe una petición pobre a propósito, como en T2.1: *«Genera una aplicación para [tu tema] de [curso]»*. Guarda una captura y anota **qué ha inventado** (campos, textos, colores, datos que pide).
+3. **Versión 2 · prompt con brief.** Escribe ahora la petición completa con la plantilla del apartado 5 de los apuntes: curso, objetivo, qué hace el alumnado, qué datos recoge (solo alias), accesibilidad e idioma, y tu texto o tus ejercicios.
+4. **Versiones 3 y 4 · una petición por cambio.** Haz como mínimo **dos** peticiones más, una cada vez. Por ejemplo:
+    - algo que falta o sobra: «Solo necesito el alias y las respuestas»;
+    - algo que falla, **descrito tal cual**: «El botón no hace nada al pulsar. Corrígelo»;
+    - algo de diseño: «Pon los títulos en negrita y la letra más grande».
+5. **Pruébala como alumno,** con datos ficticios: responde bien, responde mal a propósito y comprueba que la retroalimentación es correcta.
+6. **Mira los datos.** Pulsa **«Datos»** en la barra superior y comprueba que lo que has enviado llega a la hoja de cálculo y que **no hay datos personales**.
+7. **Revisa** con la lista del apartado 6 de los apuntes: respuestas correctas, información que no sale de tu texto, accesibilidad y privacidad. Corrige al menos una cosa.
+8. **Publica.** Pulsa **«Publicar»**, elige una dirección tipo `tu-actividad.my.canva.site` y copia el enlace. Ábrelo en una ventana privada para comprobar que funciona.
+9. **Guarda** los prompts de cada versión (ayúdate del historial de versiones de Canva) y una captura de la versión 1 y de la final.
 
-2. **Elige uno** y justifica la elección en dos líneas.
-3. **Desarróllalo** con el brief completo y pide una versión concreta para tu sesión de 55 minutos.
-4. **Pide una adaptación** para la diversidad de tu grupo: más apoyo visual, menos texto, un paso extra o una versión con menos recursos.
-5. **Pasa la lista de revisión** del apartado 5 de los apuntes: currículo, tiempo, recursos, diversidad, evidencia y datos.
-6. **Guarda el antes y el después**: la primera propuesta y la versión final. Anota en tres o cuatro líneas qué cambiaste y por qué.
-
-<details>
-<summary>➕ O2 · Una actividad sin pantallas (opcional): practica los límites</summary>
-
-Repite T2.2 con una restricción: **sin ordenadores ni proyector**. Pide la actividad y comprueba si la IA respeta el límite o vuelve a proponer recursos que no tienes. Después, pide una versión con **un solo material impreso**. ¿Qué cambia en la secuencia?
-
-</details>
+**Alternativa si Canva IA no te deja programar:** haz los mismos pasos con otro asistente que genere aplicaciones o páginas HTML (por ejemplo, Gemini con Canvas, Claude o ChatGPT) y cuenta en la entrega cuál has usado.
 
 <details>
-<summary>➕ O3 · Adapta para tres perfiles (opcional): una actividad, tres entradas</summary>
+<summary>➕ O2 · Tres enfoques antes de generar (opcional): elige antes de programar</summary>
 
-Coge la actividad que has diseñado en T2.2 y pide tres versiones:
-
-- para quien necesita **más apoyo** (instrucciones paso a paso, ejemplo resuelto);
-- para quien necesita **más reto** (una extensión o un problema abierto);
-- para quien tiene **dificultades de lectura** (menos texto, apoyos visuales).
-
-Revisa que las tres sigan trabajando el mismo objetivo. Si alguna lo cambia, corrígela.
-
-</details>
-
-<details>
-<summary>➕ O4 · Un revisor que no te dé la razón (opcional): busca los fallos de tu actividad</summary>
-
-Pide a tu proyecto:
+Antes de pedir la aplicación, pide tres ideas:
 
 ```text
-Haz de revisor crítico de esta actividad: [pégala]. No me elogies.
-Busca problemas: objetivos que no se evalúan, tiempos irreales,
-materiales que no tengo, instrucciones ambiguas, pasos que no se explican
-y actividades que se pueden copiar sin aprender. Para cada problema,
-propón una corrección.
+Dame tres enfoques distintos de aplicación para esta actividad, en una línea
+cada uno (por ejemplo: ordenar, clasificar o responder). No desarrolles
+ninguno todavía. Para cada uno, dime qué gana y qué pierde con mi grupo y mis recursos.
 ```
 
-Decide tú qué problemas son reales y qué cambios aplicas.
+Elige uno, justifica la elección en dos líneas y desarróllalo en Canva IA con tu brief.
 
 </details>
 
 <details>
-<summary>➕ O5 · De actividad a situación de aprendizaje (opcional): añade competencias y criterios</summary>
+<summary>➕ O3 · Revisa la privacidad de tu aplicación (opcional): qué recoge y quién lo ve</summary>
 
-Amplía tu actividad a una secuencia de dos o tres sesiones. Pide a la IA que te ayude a relacionarla con las competencias y los criterios de evaluación de tu programación. Revisa la propuesta: la IA no conoce tu currículo como tú. Añade solo lo que puedas defender.
+Abre la hoja de **Datos** de tu aplicación y responde:
+
+- ¿Qué campos recoge? ¿Cuáles **no necesitas**? (En el ejemplo de la mini-práctica, la primera versión pedía email y tema de interés sin que nadie lo hubiera pedido.)
+- ¿Se puede sustituir el nombre por un **alias o un número de lista**?
+- La dirección `my.canva.site` es **pública**: ¿qué verá alguien que la abra? ¿Qué quedaría guardado si la usara el alumnado real?
+- Pide a Canva IA que elimine los campos que no necesitas y comprueba la hoja otra vez.
+
+Escribe tres líneas con lo que cambiarías antes de usarla en clase.
+
+</details>
+
+<details>
+<summary>➕ O4 · Accesibilidad y apoyos (opcional): más allá del icono</summary>
+
+En el ejemplo de la mini-práctica se pide «un icono visual para alumnado con dislexia». Un icono no hace accesible una página. Revisa la tuya:
+
+- ¿Se lee bien (contraste, tamaño de letra, frases cortas)?
+- ¿Se puede usar solo con teclado?
+- ¿Se ve bien en el móvil?
+
+Pide a Canva IA dos cambios concretos (por ejemplo, «Letra más grande y mayor contraste» y «Añade un glosario de seis palabras con definiciones de una línea») y compara el antes y el después. Describe el apoyo que haría falta, **nunca a una persona**.
+
+</details>
+
+<details>
+<summary>➕ O5 · Otro tipo de aplicación (opcional): juegos, líneas del tiempo y clasificaciones</summary>
+
+En Canva IA, al elegir **Programar**, aparecen ideas como una línea del tiempo interactiva, un juego de tarjetas de aprendizaje, una actividad de clasificación o un juego de arrastrar y soltar. Elige una, adáptala a tu tema y pide:
+
+```text
+Crea un juego de arrastrar y soltar para [curso] de [materia] en el que el
+alumnado ordene o clasifique [elementos de tu tema]. Botones «Evaluar
+respuesta», «Reiniciar juego» y «Mostrar pista». Usa solo la información que te doy: [pega los datos].
+```
+
+Pide después una opción extra («Añade una opción para mostrar pistas») y observa cómo cambia la versión.
 
 </details>
 
@@ -159,23 +179,24 @@ Amplía tu actividad a una secuencia de dos o tres sesiones. Pide a la IA que te
 
 Sube a Aules un único documento con:
 
-- [ ] Tu **ficha de actividad** final, con la secuencia, los materiales y la evidencia (T2.2).
-- [ ] El **antes y el después** de T2.3 y las tres o cuatro líneas con los cambios.
+- [ ] Tu **ficha de actividad** final, con la secuencia, los materiales, la evidencia y la aplicación (T2.2).
 - [ ] La **comparación** de T2.1: petición corta frente a brief completo.
-- [ ] Una **captura del bloque «CÓMO DISEÑO ACTIVIDADES»** en tu proyecto (apartado 6 de los apuntes).
+- [ ] Los **prompts de cada versión** de T2.3, una captura de la versión 1 y otra de la versión final.
+- [ ] El **enlace** de tu aplicación publicada y una frase con lo que has cambiado después de probarla como alumno.
+- [ ] Una **captura del bloque «CÓMO DISEÑO ACTIVIDADES»** en tu proyecto (apartado 7 de los apuntes).
 - [ ] La **Ficha 4D n.º 2**, con una o dos líneas por apartado.
 
 ```text
 DELEGACIÓN      ¿Qué le pedí a la IA? ¿Qué decidí yo?
 DESCRIPCIÓN     ¿Qué datos le di en el brief? ¿Qué cambiaría?
-DISCERNIMIENTO  ¿Qué era genérico o inventado? ¿Cómo lo detecté?
-DILIGENCIA      ¿Qué datos evité? ¿Comprobé el currículo y los recursos?
+DISCERNIMIENTO  ¿Qué era genérico, inventado o no funcionaba? ¿Cómo lo detecté?
+DILIGENCIA      ¿Qué datos evité, incluso en la aplicación? ¿Qué revisé antes de publicarla?
 ```
 
-**Foro:** comparte tu brief (sin datos personales) y una de las adaptaciones que has hecho. Comenta el brief de un compañero: ¿qué dato le falta para que la actividad encaje mejor?
+**Foro:** comparte el enlace de tu aplicación y tu brief (sin datos personales). Prueba la de un compañero y comenta: ¿qué cambio le pedirías a la IA para mejorarla?
 
-**Antes de entregar,** revisa que no aparezca ningún dato personal real: ni nombres de alumnado, ni del centro, ni tu correo.
+**Antes de entregar,** revisa que no aparezca ningún dato personal real: ni nombres de alumnado, ni del centro, ni tu correo. Comprueba también que tu aplicación no recoge ninguno.
 
 Si has hecho alguna tarea opcional, puedes añadirla al final del documento.
 
-> **Guarda tu actividad.** Es la materia prima de la Semana 3 (rúbrica) y de la Semana 4 (corrección y mejora), y formará parte de la unidad de la actividad final.
+> **Guarda tu actividad y tu aplicación.** Son la materia prima de la Semana 3 (rúbrica) y de la Semana 4 (corrección y mejora), y formarán parte de la unidad de la actividad final.

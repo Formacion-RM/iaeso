@@ -2,7 +2,7 @@
 
 > **Borrador de trabajo.** Esqueleto pendiente de revisión con Manoli. Los ejemplos y las imágenes se cerrarán al preparar las presentaciones.
 
-Esta semana diseñas **una actividad completa** con ayuda de la IA: no una idea suelta, sino algo que puedas llevar a clase tal cual. Es la semana de la **Descripción**: cuanto mejor expliques el contexto, menos tendrá que inventar la IA. Son unos 30 minutos de lectura.
+Esta semana diseñas **una situación de aprendizaje** de ESO o Bachillerato con ayuda de la IA y la conviertes en **una aplicación web que el alumnado puede usar**, hecha con *vibecoding* en Canva IA: describes lo que quieres y la IA programa. Es la semana de la **Descripción**: cuanto mejor expliques el contexto, menos tendrá que inventar la IA. Son unos 35 minutos de lectura.
 
 ## 1. Qué es diseñar una actividad con IA
 
@@ -81,7 +81,55 @@ La primera respuesta casi nunca es la definitiva. No empieces de cero: pide camb
 
 Descripción y Discernimiento forman el **bucle**: describes, revisas lo que te da y vuelves a describir mejor. En dos o tres vueltas suele quedar una actividad que puedes usar.
 
-## 5. Revisar antes de usar
+## 5. De la actividad a una aplicación: vibecoding con Canva IA
+
+*Vibecoding* es crear una aplicación **describiéndola en lenguaje natural**: tú escribes qué quieres y la IA genera el código. No hace falta saber programar. Canva IA lo ofrece con el botón **«</> Programar»** (en Canva, pestaña **Canva IA**).
+
+Lo que te da Canva IA al programar:
+
+- **Vista previa** inmediata de lo que genera, para probarlo como si fueras alumno.
+- **Historial de versiones:** cada petición genera una versión nueva y puedes volver atrás.
+- **Datos:** las respuestas del alumnado se guardan en una **hoja de cálculo de Canva**.
+- **Publicación** en una dirección propia del tipo `nombre.my.canva.site`.
+
+Sirve para fichas interactivas, formularios, juegos de arrastrar y soltar, líneas del tiempo, cuestionarios o actividades de clasificación. Canva IA avisa de que **puede cometer errores**: lo que genera se revisa siempre.
+
+### Un ejemplo: «Le damos la vuelta a la clase»
+
+Un docente quiere un formulario para su clase *flipped classroom*: el alumnado ve un vídeo en casa y responde unas preguntas. Se construye en **cuatro versiones**, una petición cada vez:
+
+| Versión | Qué pide el docente | Qué ocurre |
+| --- | --- | --- |
+| 1 | «Generar un formulario para mi clase flipped classroom. Título "LE DAMOS LA VUELTA A LA CLASE"» | Funciona, pero pide email y tema de interés: la IA **rellena los huecos** (el prompt era pobre). |
+| 2 | «Solo necesito el nombre del estudiante y el título del vídeo. Añade un bloque para insertar un vídeo de YouTube» | Se simplifica, pero el vídeo incrustado **no se ve**. |
+| 3 | Añade la URL del vídeo, un icono para alumnado con dislexia y dos campos: «¿Tienes dudas?» (con instrucciones) y «¿Qué has aprendido?» | Aparecen los campos, pero el vídeo sigue sin funcionar. |
+| 4 | Un banner «Último día: viernes 5», **sustituir el vídeo por un botón rojo «Ver vídeo en YouTube»** con su enlace, texto de ayuda y títulos en negrita con dos puntos | Versión final: la usa el alumnado y las respuestas llegan a la hoja de cálculo. |
+
+Fíjate en cuatro cosas:
+
+1. **El primer prompt era pobre a propósito.** Es la «petición corta» de la tarea 1: la IA decide por ti.
+2. **Cada petición cambia una cosa o un pequeño grupo de cosas.** Así sabes qué ha provocado cada cambio.
+3. **Cuando algo falla, se lo dices tal cual:** «el enlace incrustado del vídeo no funciona. Cambia el campo por un botón…». No hace falta saber por qué falla.
+4. **Se prueba como alumno** y se comprueba que los datos llegan a la hoja.
+
+> Esta aplicación recoge el **nombre del estudiante**. En el curso **no uses nombres reales**: pide un alias o un número de lista, o no recojas ningún dato. Lo publicado en `my.canva.site` es una página web pública.
+
+### Del brief a la aplicación
+
+Tu brief de seis datos sirve también para programar. Añade solo tres cosas:
+
+```text
+Crea una aplicación web para [curso] de [materia] sobre [tema].
+Objetivo: [lo que el alumnado debe saber hacer].
+Qué hace el alumnado: [leer, arrastrar, responder, clasificar…].
+Qué datos recoge: solo [alias o número de lista] y [respuestas].
+Accesibilidad: letra grande, buen contraste, botones claros, uso con teclado.
+Idioma: [castellano / valenciano]. Usa solo información de este texto: [pega el texto].
+```
+
+Y después, **itera**: una petición por cambio, con lo que ves y lo que falta.
+
+## 6. Revisar antes de usar
 
 Antes de llevar la actividad al aula, comprueba:
 
@@ -90,11 +138,15 @@ Antes de llevar la actividad al aula, comprueba:
 - **Recursos:** existen en tu centro y funcionan.
 - **Diversidad:** hay apoyo para quien lo necesita y reto para quien va más rápido.
 - **Evidencia:** puedes recoger algo al final para saber si ha funcionado.
-- **Datos:** no hay ningún dato personal real en lo que has pegado.
+- **Datos:** no hay ningún dato personal real en lo que has pegado ni en lo que la aplicación recoge.
+- **La aplicación:** respuestas correctas de verdad, sin datos inventados fuera del texto, probada como alumno y con teclado, y legible en el móvil.
+- **Publicación:** la dirección es pública. Antes de compartirla, revisa qué datos recoge y quién puede verlos.
+- **Accesibilidad real:** un icono «para dislexia» no hace accesible una página. Comprueba contraste, tamaño de letra, frases cortas y que se puede usar sin ratón.
+- **Uso de IA:** una línea al pie: «Borrador elaborado con ayuda de IA y revisado por el docente».
 
 La IA propone; tú decides qué entra en el aula. Y si algo no encaja, no lo adaptes a ciegas: cambia el brief y vuelve a pedir.
 
-## 6. Tu proyecto crece: «CÓMO DISEÑO ACTIVIDADES»
+## 7. Tu proyecto crece: «CÓMO DISEÑO ACTIVIDADES»
 
 Esta semana añades al proyecto un bloque con tu forma de diseñar. Así no tendrás que repetir el brief en cada conversación.
 
@@ -106,9 +158,10 @@ CÓMO DISEÑO ACTIVIDADES
 - Incluye inicio, desarrollo, cierre y una evidencia de aprendizaje.
 - No inventes recursos ni normativa.
 - Ofrece una adaptación para diversidad y otra con menos recursos.
+- Si propones una aplicación, que recoja solo alias o ningún dato personal.
 ```
 
-Guarda la actividad que diseñes: en la Semana 3 construirás su rúbrica y en la Semana 4 la corregirás y mejorarás. Formará parte de la unidad de la actividad final.
+Guarda la actividad y la aplicación que diseñes: en la Semana 3 construirás su rúbrica y en la Semana 4 la corregirás y mejorarás. Formará parte de la unidad de la actividad final.
 
 ## Las 4D al diseñar
 
@@ -117,7 +170,7 @@ Guarda la actividad que diseñes: en la Semana 3 construirás su rúbrica y en l
 | Delegación | ¿Qué le pido a la IA (propuestas, variantes, materiales) y qué decido yo (objetivo, grupo, qué entra en clase)? |
 | Descripción | ¿Le he dado los seis datos del brief? ¿Qué le falta para no inventar? |
 | Discernimiento | ¿La actividad encaja con mi currículo y mi tiempo? ¿Qué es genérico o inventado? |
-| Diligencia | ¿Hay datos personales? ¿He comprobado recursos y normativa? ¿Puedo explicar de dónde sale la actividad? |
+| Diligencia | ¿Hay datos personales, también en lo que recoge la aplicación? ¿He comprobado recursos y normativa? ¿Puedo explicar de dónde sale la actividad? |
 
 ## Lo que te tienes que llevar de esta semana
 
@@ -125,4 +178,5 @@ Guarda la actividad que diseñes: en la Semana 3 construirás su rúbrica y en l
 2. **El brief de seis datos** es lo que convierte una petición genérica en una actividad usable.
 3. **Itera sin empezar de cero:** pide variantes, recorta, adapta y concreta.
 4. **Revisa antes de usar:** currículo, tiempo, recursos, diversidad, evidencia y datos.
-5. **La IA propone; tú decides** qué entra en tu aula.
+5. **Vibecoding:** describes, pruebas, pides un cambio cada vez y publicas solo lo que has revisado.
+6. **La IA propone; tú decides** qué entra en tu aula.

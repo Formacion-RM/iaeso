@@ -76,10 +76,40 @@ En la escalera de la delegación de la Semana 1, tu proyecto con el bloque «CÓ
 
 Antes de crear ese procedimiento, pruébalo varias veces con el proyecto y comprueba que las actividades que salen se parecen a lo que harías tú. Si tienes que corregir siempre lo mismo, ese «siempre» es la instrucción que falta.
 
+## Vibecoding: qué es y qué límites tiene
+
+El *vibecoding* consiste en crear software **describiendo lo que quieres** en lenguaje natural y dejando que la IA escriba el código. Para un docente es una forma rápida de convertir una actividad en algo interactivo. También tiene límites:
+
+| Qué ofrece | Qué conviene recordar |
+| --- | --- |
+| Una primera versión en segundos | Es solo un primer borrador: casi nunca sirve tal cual |
+| Cambios con una frase | Cada cambio puede estropear algo que ya funcionaba: prueba después de cada uno |
+| Historial de versiones | Puedes volver atrás, pero no sabes todo lo que ha cambiado por dentro |
+| No hace falta programar | Sí hace falta **probar**: las respuestas correctas, la retroalimentación y los datos |
+| Publicación con un clic | Lo publicado es público: revisa antes qué muestra y qué recoge |
+
+La regla práctica es la misma que en el resto de la semana: **describes, pruebas, corriges y decides**.
+
+## Una aplicación publicada es una web pública
+
+Cuando publicas en `nombre.my.canva.site`, cualquiera con el enlace puede abrirla. Si además guarda respuestas, estás **recogiendo datos**. Antes de usarla con alumnado real:
+
+- Recoge **lo mínimo**: un alias, un número de lista o nada. Si no necesitas un dato, quítalo.
+- Consulta las normas de tu centro y de la Conselleria sobre herramientas y datos del alumnado. Las cuentas personales no son las de la GVA (Semana 1).
+- No publiques imágenes ni textos del alumnado.
+- Comprueba qué ve alguien que abre el enlace en una ventana privada.
+
+En esta semana todo es **de práctica**: datos ficticios y sin alumnado real.
+
+## Si Canva IA no es tu herramienta
+
+Canva IA es el ejemplo que usamos, pero el procedimiento vale con otras herramientas: Gemini con Canvas, Claude o ChatGPT generan aplicaciones o páginas HTML a partir de una descripción. Lo que cambia es dónde se publican y cómo se guardan los datos. El brief, la iteración y la revisión son los mismos.
+
 ## Para seguir aprendiendo
 
 - Curso de Anthropic «AI Fluency», origen del marco de las 4D.
 - Marco de competencias en IA para docentes de la UNESCO (2024).
 - Guías de la AEPD sobre protección de datos en los centros educativos.
 - [Semana 1 de este curso](../semana1/para-saber-mas.md): contexto, proyecto y límites.
+- [Crear materiales y adaptarlos con IA (DUA)](https://samuelsoriano.es/aules/ies-carrus/materiales/guia-sesion2.html): guía con demostraciones de adaptación a tres niveles, fichas imprimibles y actividades interactivas (Samuel Soriano, licencia CC BY-NC-SA 4.0).
 - Tu programación didáctica: la única fuente que sabe qué toca de verdad en tu materia.

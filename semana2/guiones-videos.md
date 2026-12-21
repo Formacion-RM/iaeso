@@ -8,10 +8,10 @@ Son dos vídeos cortos, de unos 3 minutos. Cada uno enseña un truco que se pued
 
 | | Vídeo 1 | Vídeo 2 |
 | --- | --- | --- |
-| Título | Seis datos que cambian la actividad | Tres versiones y una decisión |
-| Truco | Escribir el brief de la actividad antes de pedirla | Pedir enfoques distintos, elegir y adaptar |
+| Título | Seis datos que cambian la actividad | De la actividad a una aplicación con Canva IA |
+| Truco | Escribir el brief de la actividad antes de pedirla | Describir una aplicación, pedir un cambio cada vez y probarla como alumno |
 | Duración | Unos 3 min (10 escenas) | Unos 3 min (10 escenas) |
-| Cuándo se ve | Antes de T2.2 | Antes de T2.3 |
+| Cuándo se ve | Antes de T2.2 | Antes de T2.3 (vibecoding) |
 
 - **Tono:** cercano, de tú, como cuando le cuentas un truco a un compañero en la sala de profesores.
 - **Ritmo:** sin prisa, como si lo explicaras en clase.
@@ -83,66 +83,66 @@ Lo que se lleva quien lo ve: un brief de seis datos para pedir actividades que e
 
 *Locución:* Ahora te toca a ti: escribe tu brief, pide la actividad y guarda la que te quedes. La usarás en las próximas semanas.
 
-## Vídeo 2 · Tres versiones y una decisión
+## Vídeo 2 · De la actividad a una aplicación con Canva IA
 
-Lo que se lleva quien lo ve: una forma de pedir enfoques distintos, elegir con criterios y adaptar la actividad sin empezar de cero.
+Lo que se lleva quien lo ve: un recorrido para convertir su actividad en una aplicación web con Canva IA, pidiendo un cambio cada vez, probándola como alumno y publicándola sin datos personales. Se apoya en el ejemplo «Le damos la vuelta a la clase» de la mini-práctica.
 
 ### 1 · Portada
 
-*En pantalla:* «Semana 2 · Vídeo 2 · Truco práctico», el título «Tres versiones y una decisión» y debajo «No te quedes con la primera respuesta».
+*En pantalla:* «Semana 2 · Vídeo 2 · Truco práctico», el título «De la actividad a una aplicación con Canva IA» y debajo «Describe, prueba y cambia una cosa cada vez».
 
-*Locución:* Hola. Hoy te traigo un truco para salir de la primera respuesta de la IA, que casi siempre es la más genérica.
+*Locución:* Hola. Hoy vas a convertir tu actividad en una aplicación que el alumnado puede usar, sin escribir una línea de código.
 
-### 2 · El problema
+### 2 · Qué es el vibecoding
 
-*En pantalla:* «La primera respuesta suele ser la más predecible», y tres actividades casi iguales con distinto título.
+*En pantalla:* «Vibecoding» y tres pasos: Describes, La IA programa, Tú pruebas.
 
-*Locución:* Si pides una actividad y aceptas lo primero que te da, acabas con la actividad más previsible. No es que esté mal: es que hay otras mejores para tu grupo.
+*Locución:* Se llama vibecoding: tú describes lo que quieres con tus palabras, la IA programa la aplicación y tú la pruebas. En Canva IA está en el botón Programar.
 
-### 3 · El truco
+### 3 · Dónde está
 
-*En pantalla:* «Pide tres enfoques antes de desarrollar uno» y la frase completa.
+*En pantalla:* esquema de la pantalla de Canva IA con el botón «</> Programar» destacado, el chat a la izquierda y la vista previa a la derecha.
 
-*Locución:* El truco es pedir tres enfoques distintos antes de desarrollar ninguno. Así eliges tú la dirección en lugar de aceptar la primera.
+*Locución:* Entras en Canva, abres la pestaña Canva IA y pulsas Programar. A la izquierda tienes el chat y a la derecha, la vista previa de lo que genera.
 
-### 4 · Cómo pedirlo
+### 4 · El primer prompt
 
-*En pantalla:* el texto: «Dame tres enfoques para esta actividad, en una línea cada uno. No desarrolles ninguno. Para cada uno, dime qué gana y qué pierde con mi grupo y mis recursos».
+*En pantalla:* el prompt «Generar un formulario para mi clase flipped classroom. Título “LE DAMOS LA VUELTA A LA CLASE”» y, debajo, los campos que inventa: nombre, email, tema de interés y comentarios.
 
-*Locución:* Se lo pides así: tres enfoques, en una línea cada uno, sin desarrollar. Y para cada uno, qué gana y qué pierde con tu grupo y tus recursos.
+*Locución:* Empezamos con un prompt corto, como este. La aplicación funciona, pero pide el email y un tema de interés que nadie ha pedido. Como no le has dicho nada, la IA lo decide por ti.
 
-### 5 · Elegir con criterios
+### 5 · Un cambio cada vez
 
-*En pantalla:* «Elige con criterios»: encaje con el objetivo, tiempo real, recursos, diversidad y evidencia.
+*En pantalla:* tabla de cuatro versiones con una petición por fila: «Solo necesito el nombre y el título del vídeo», «Añade el enlace del vídeo y dos preguntas», «Cambia el vídeo por un botón rojo» y «Pon los títulos en negrita».
 
-*Locución:* Para elegir, no mires solo cuál te gusta más. Mira cuál encaja con el objetivo, cuál cabe en el tiempo, cuál puedes hacer con tus recursos y cuál te deja una evidencia.
+*Locución:* Después, vas pidiendo cambios de uno en uno. Así sabes qué ha provocado cada uno. Cada petición genera una versión nueva, y siempre puedes volver atrás.
 
-### 6 · Desarrollar el elegido
+### 6 · Cuando algo falla
 
-*En pantalla:* «Ahora sí: desarrolla el que has elegido» y el brief completo.
+*En pantalla:* «El enlace incrustado del vídeo no funciona» y la respuesta: botón rojo «Ver vídeo en YouTube».
 
-*Locución:* Cuando hayas elegido, pide que desarrolle ese enfoque con el brief completo. Así la respuesta ya parte de una decisión tuya.
+*Locución:* Cuando algo no funciona, díselo tal cual. En el ejemplo, el vídeo incrustado no se veía. Bastó con decir que no funcionaba y pedir un botón que lo abriera en YouTube.
 
-### 7 · Adaptar
+### 7 · Pruébala como alumno
 
-*En pantalla:* «Y pide una adaptación»: más apoyo, más reto o menos recursos.
+*En pantalla:* el formulario final con datos ficticios, y al lado la hoja de cálculo con una fila nueva.
 
-*Locución:* Después pide una adaptación: una versión con más apoyo, otra con más reto o la misma actividad con menos recursos. La diversidad de tu grupo no cabe en una sola versión.
+*Locución:* Pruébala como si fueras alumno, con datos inventados. Responde bien, responde mal, y mira en la pestaña Datos que las respuestas llegan a la hoja de cálculo.
 
-### 8 · Antes y después
+### 8 · Cuidado con los datos
 
-*En pantalla:* «La misma actividad, tres vueltas después»: primera propuesta, enfoque elegido y versión final.
+*En pantalla:* «Una aplicación publicada es una web pública» y tres avisos: «Sin nombres reales», «Solo los datos que necesitas» y «Comprueba qué ve cualquiera».
 
-*Locución:* Fíjate en el antes y el después. No has empezado de cero: has elegido, concretado y adaptado. Eso es iterar.
+*Locución:* Cuidado con los datos. Una aplicación publicada es una página web pública. No uses nombres reales, pide solo lo imprescindible y mira qué ve cualquier persona que abra el enlace.
 
-### 9 · Cuándo no hace falta
+### 9 · Publicar
 
-*En pantalla:* «No siempre hace falta»: sí para actividades, secuencias y materiales; no para tareas simples.
+*En pantalla:* el botón «Publicar» y una dirección del tipo «tu-actividad.my.canva.site».
 
-*Locución:* No hace falta para todo. Para una actividad o una secuencia, sí. Para reescribir una frase o resumir un texto, no te compliques.
+*Locución:* Cuando la hayas revisado, pulsa Publicar y elige un nombre. Tendrás una dirección propia que puedes compartir con tus compañeros en el foro.
 
 ### 10 · Cierre
 
-*En pantalla:* «Ahora te toca», «T2.3 · Tres versiones y una decisión» y «Elige, desarrolla y adapta tu actividad».
+*En pantalla:* «Ahora te toca», «T2.3 · Vibecoding con Canva IA» y «Prompt corto, prompt con brief, dos cambios, prueba y publicación».
 
-*Locución:* Ahora te toca: pide tres enfoques, elige uno, desarróllalo y adapta la versión final. Y guarda el antes y el después.
+*Locución:* Ahora te toca: prueba un prompt corto, luego uno con tu brief, pide dos cambios, pruébala y publícala. Guarda los prompts de cada versión.
