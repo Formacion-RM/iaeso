@@ -1,0 +1,159 @@
+1
+00:00:10,700 --> 00:00:16,723
+Hola. Si alguna vez has pedido una actividad y
+te han devuelto algo que no encaja con tu clase,
+
+2
+00:00:16,773 --> 00:00:20,623
+el problema casi nunca es la
+IA: es lo que no le has contado.
+
+3
+00:00:23,773 --> 00:00:26,868
+Cuando pides una actividad
+en una sola línea,
+
+4
+00:00:26,918 --> 00:00:31,132
+la IA tiene que decidir por ti
+el curso, el nivel, el tiempo,
+
+5
+00:00:31,182 --> 00:00:33,858
+los agrupamientos y hasta la evidencia.
+
+6
+00:00:34,458 --> 00:00:36,939
+Y lo decide sin conocer a tu grupo.
+
+7
+00:00:40,089 --> 00:00:43,023
+La solución es escribir
+un brief antes de pedir.
+
+8
+00:00:43,623 --> 00:00:44,890
+No es un formulario:
+
+9
+00:00:44,940 --> 00:00:50,353
+son seis datos que tú ya tienes en la cabeza
+y que la IA necesita para no inventar.
+
+10
+00:00:53,503 --> 00:00:55,009
+Materia y curso.
+
+11
+00:00:55,609 --> 00:00:57,266
+Objetivo de aprendizaje.
+
+12
+00:00:57,866 --> 00:01:00,881
+Qué saben ya y qué errores son habituales.
+
+13
+00:01:01,481 --> 00:01:04,310
+Cómo es el grupo, sin datos personales.
+
+14
+00:01:04,910 --> 00:01:06,799
+Tiempo y recursos reales.
+
+15
+00:01:07,399 --> 00:01:09,346
+Y qué formato quieres recibir.
+
+16
+00:01:12,496 --> 00:01:13,851
+Mira la diferencia.
+
+17
+00:01:14,451 --> 00:01:18,302
+A la izquierda, una petición
+que deja todo abierto.
+
+18
+00:01:18,902 --> 00:01:24,955
+A la derecha, el mismo tema con curso,
+objetivo, errores frecuentes, grupo, tiempo,
+
+19
+00:01:25,005 --> 00:01:26,793
+recursos y una evidencia.
+
+20
+00:01:29,943 --> 00:01:33,527
+Con el brief, la respuesta
+ya no es una idea suelta.
+
+21
+00:01:34,127 --> 00:01:38,326
+Es una secuencia que cabe en una
+sesión y que puedes llevar al aula.
+
+22
+00:01:41,476 --> 00:01:44,851
+El brief se guarda en tu
+proyecto «IA para docentes».
+
+23
+00:01:45,451 --> 00:01:51,009
+Lo escribes una vez y solo cambias lo que
+cambia: el tema, el grupo o el objetivo.
+
+24
+00:01:54,159 --> 00:01:56,651
+No pongas datos reales de tu alumnado.
+
+25
+00:01:57,251 --> 00:02:01,520
+No dejes el objetivo en «repasar el
+tema»: di qué tienen que saber hacer.
+
+26
+00:02:02,120 --> 00:02:08,014
+Y revisa el tiempo: la IA suele proponer
+más de lo que cabe en 55 minutos.
+
+27
+00:02:11,164 --> 00:02:14,017
+Antes de usarla, comprueba seis cosas:
+
+28
+00:02:14,617 --> 00:02:16,367
+que encaja en tu currículo,
+
+29
+00:02:16,717 --> 00:02:18,245
+que cabe en el tiempo,
+
+30
+00:02:18,595 --> 00:02:20,206
+que tienes los recursos,
+
+31
+00:02:20,556 --> 00:02:22,363
+que contempla la diversidad,
+
+32
+00:02:22,713 --> 00:02:24,858
+que puedes recoger una evidencia
+
+33
+00:02:25,208 --> 00:02:27,642
+y que no has pegado datos personales.
+
+34
+00:02:30,792 --> 00:02:32,077
+Ahora te toca a ti.
+
+35
+00:02:32,677 --> 00:02:36,969
+Escribe tu brief, pide la actividad
+y guarda la que te quedes.
+
+36
+00:02:37,569 --> 00:02:40,039
+La usarás en las próximas semanas.
+
